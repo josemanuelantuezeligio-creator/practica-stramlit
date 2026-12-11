@@ -9,7 +9,7 @@ import seaborn as sns
 from scipy import stats
 
 st.set_page_config(
-    page_title="AgroInsight | Rendimiento y riego",
+    page_title="AgroRiego | Rendimiento y riego",
     layout="wide"
 )
 
